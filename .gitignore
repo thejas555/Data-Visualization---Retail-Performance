@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+~$*.docx
+~$*.xlsx
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
